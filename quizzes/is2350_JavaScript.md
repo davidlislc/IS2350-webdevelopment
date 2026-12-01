@@ -112,17 +112,3 @@
 - C) Automatically write HTML elements
 - D) Style CSS colors
 
-**17. In the form submission example, what method is used on the event object to prevent browser page refresh?**
-
-- A) event.preventDefault()
-- B) event.stopRefresh()
-- C) form.reset()
-- D) event.cancelSubmit()
-
-**18. In the form submission example, what method is called on the form element to reset input fields?**
-
-- A) form.reset()
-- B) form.clear()
-- C) form.empty()
-- D) form.preventDefault()
-
